@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://repository-chi-three.vercel.app/sitemap.xml
